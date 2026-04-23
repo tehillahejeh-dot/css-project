@@ -1,0 +1,31 @@
+.navbar{
+  display: flex;
+  justify-content:space-between;
+  margin:  0px 114px;
+}
+.menu-items{
+  display: flex;
+  gap:40px;
+  list-style-type: none;
+}
+
+.brandname{
+  font-size: 24px;
+  line-height: 36px;
+  letter-spacing: -0.24px;
+  color:#1A1A1A ;
+  font-weight: bold;
+  
+}
+.button-div button{
+  height: 44px;
+  width: 108.47;
+  border-radius: 6px;
+  background-color:#FF5733 ;
+  color: white;
+  border: 1px solid;
+}
+.button-div a{
+  width: 46.546875px;
+  height: 24px;
+}

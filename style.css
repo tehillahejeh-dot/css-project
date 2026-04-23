@@ -1,0 +1,32 @@
+/* Element selector */
+p {
+    font-size: 16px;
+    color: #333;
+}
+
+/* Class selector */
+.card {
+    width: 60%;
+    margin: 50px auto;
+    padding: 20px;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    background-color: #f9f9f9;
+}
+
+/* ID selector */
+#studentName {
+    font-family: Arial, sans-serif;
+}
+
+/* Descendant selector */
+.card p {
+    margin-bottom: 10px;
+}
+
+/* Additional styling */
+.details {
+    background-color: #e0e0e0;
+    padding: 10px;
+    margin-top: 10px;
+}
